@@ -1,6 +1,6 @@
 # bunmaska-site
 
-The landing page **and** docs for [Bunmaska](https://github.com/ipfizz/bunmaska) - one
+The landing page **and** docs for [Bunmaska](https://github.com/cereble/bunmaska) - one
 app, statically rendered. Apple-clean, warm "Maska Gold" accent, hairline borders,
 zero drop shadows. Tone: funny, dry, allergic to lying (matches the Bunmaska README).
 

@@ -172,7 +172,7 @@ ${DEV_STATE_FILE}
 const readme = (vars: TemplateVars): string =>
   `# ${vars.name}
 
-A desktop app built with [Bunmaska](https://github.com/ipfizz/bunmaska) - a
+A desktop app built with [Bunmaska](https://github.com/cereble/bunmaska) - a
 drop-in Electron replacement on Bun + system WebKit.
 
 ## Develop

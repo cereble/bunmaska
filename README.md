@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://www.npmjs.com/package/bunmaska"><img src="https://img.shields.io/npm/v/bunmaska?style=flat-square&color=e0a019&label=npm" alt="npm"></a>
-  <a href="https://github.com/ipfizz/bunmaska/stargazers"><img src="https://img.shields.io/github/stars/ipfizz/bunmaska?style=flat-square&color=e0a019&label=stars" alt="Stars"></a>
+  <a href="https://github.com/cereble/bunmaska/stargazers"><img src="https://img.shields.io/github/stars/cereble/bunmaska?style=flat-square&color=e0a019&label=stars" alt="Stars"></a>
   <img src="https://img.shields.io/badge/platforms-macOS%20%C2%B7%20Linux%20%C2%B7%20Windows-555?style=flat-square" alt="Platforms">
   <img src="https://img.shields.io/badge/Chromium-none-2f7d4f?style=flat-square" alt="No Chromium">
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-555?style=flat-square" alt="MIT license"></a>
@@ -133,7 +133,7 @@ Two things that aren't "Electron but smaller" - they're structurally different.
 You somehow found this repo before we told anyone. Hello. Open an issue, keep your expectations realistic, and try not to be a jerk. A proper contributing guide will exist once the project is less "held together with optimism."
 
 ```sh
-git clone https://github.com/ipfizz/bunmaska.git
+git clone https://github.com/cereble/bunmaska.git
 cd bunmaska && bun install
 bun run validate        # format + lint + type-check + test
 ```
