@@ -4,7 +4,7 @@
 > downloads, zero native builds: native modules are just `.ts` files (no
 > node-gyp). Pure `bun:ffi`, no prebuilt native binaries, zero runtime deps.
 > Beta, open source (MIT). Runs on macOS, Linux, and Windows (x64).
-> Package: https://www.npmjs.com/package/bunmaska - Source: https://github.com/ipfizz/bunmaska
+> Package: https://www.npmjs.com/package/bunmaska - Source: https://github.com/cereble/bunmaska
 
 bunmaska keeps the Electron API surface (`app`, `BrowserWindow`, `ipcMain`,
 `ipcRenderer`, `Menu`, `dialog`, `clipboard`, `webContents`) and swaps the
@@ -40,5 +40,5 @@ electron-rebuild / N-API build step for native modules.
 ## Project
 
 - [Roadmap](https://bunmaska.org/roadmap): shipped, in progress, and the honest path to beta.
-- [GitHub](https://github.com/ipfizz/bunmaska)
+- [GitHub](https://github.com/cereble/bunmaska)
 - [npm](https://www.npmjs.com/package/bunmaska)

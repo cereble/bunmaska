@@ -29,10 +29,10 @@
   "homepage": "https://bunmaska.org",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ipfizz/bunmaska.git"
+    "url": "git+https://github.com/cereble/bunmaska.git"
   },
   "bugs": {
-    "url": "https://github.com/ipfizz/bunmaska/issues"
+    "url": "https://github.com/cereble/bunmaska/issues"
   },
   "type": "module",
   "bin": {

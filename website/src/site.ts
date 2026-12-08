@@ -2,7 +2,7 @@ import pkg from '../../package.json';
 
 // The framework's package.json is the only place the version lives.
 export const VERSION: string = pkg.version;
-export const GITHUB = 'https://github.com/ipfizz/bunmaska';
+export const GITHUB = 'https://github.com/cereble/bunmaska';
 export const NPM = 'https://www.npmjs.com/package/bunmaska';
 
 /** The public URL path of a page; a file-format build reports `/about.html` and `/index.html`. */
@@ -12,7 +12,7 @@ export const pagePath = (url: URL): string => url.pathname.replace(/(\/index)?\.
 export const STARS: number | null = await (async () => {
   try {
     const token = process.env['GITHUB_TOKEN'];
-    const res = await fetch('https://api.github.com/repos/ipfizz/bunmaska', {
+    const res = await fetch('https://api.github.com/repos/cereble/bunmaska', {
       headers: {
         Accept: 'application/vnd.github+json',
         ...(token ? { Authorization: `Bearer ${token}` } : {}),
